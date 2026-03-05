@@ -1,0 +1,126 @@
+html{
+scroll-behavior:smooth;
+}
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Navigation Bar */
+nav{
+background:black;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* Header */
+header {
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: white;
+    padding: 40px;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Buttons */
+button {
+    background:#2575fc;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+background:#6a11cb;
+}
+
+/* Project Card */
+.project-card {
+width: 300px;
+margin: 20px auto;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Dark Mode */
+.dark-mode {
+background-color: black;
+color: white;
+}
+
+/* Footer */
+footer{
+background:black;
+color:white;
+padding:20px;
+margin-top:40px;
+}
+/* Mobile Responsive */
+
+@media (max-width:768px){
+
+nav a{
+display:block;
+margin:10px;
+}
+
+.project-card{
+width:90%;
+}
+
+header{
+padding:20px;
+}
+
+section{
+padding:20px;
+}
+
+}
+.project-card{
+
+width:320px;
+margin:25px auto;
+padding:20px;
+border-radius:12px;
+box-shadow:0px 6px 15px rgba(0,0,0,0.2);
+background:white;
+
+}
+.project-card:hover{
+
+transform:translateY(-10px);
+transition:0.3s;
+
+}
+input, textarea{
+
+width:250px;
+padding:10px;
+border-radius:5px;
+border:1px solid gray;
+
+}
